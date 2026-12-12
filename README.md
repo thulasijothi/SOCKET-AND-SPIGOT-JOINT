@@ -72,4 +72,5 @@ The spigot is inserted into the socket, and the slots of both components are ali
 **9. RESULT:**
 
 Thus, the Socket and Spigot Joint was successfully designed and modelled using Autodesk Fusion 360. The individual components were created and assembled to form a complete Socket and Spigot Joint.
+<img width="951" height="461" alt="image" src="https://github.com/user-attachments/assets/d6ff97d8-e530-4d3e-84a9-2db4893644eb" />
 
