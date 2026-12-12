@@ -68,14 +68,7 @@ The spigot is inserted into the socket, and the slots of both components are ali
 4. Agricultural machinery.
 5. Mechanical linkages.
 
-**9. PRECAUTIONS:**
-
-1. Maintain accurate dimensions of all components.
-2. Ensure proper alignment of the socket and spigot.
-3. Provide the correct taper to the cotter.
-4. Ensure proper fitting of the cotter.
-5. Avoid interference between assembled components.
-
-**10. RESULT:**
+**9. RESULT:**
 
 Thus, the Socket and Spigot Joint was successfully designed and modelled using Autodesk Fusion 360. The individual components were created and assembled to form a complete Socket and Spigot Joint.
+
