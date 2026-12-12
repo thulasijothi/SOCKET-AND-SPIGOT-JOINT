@@ -6,6 +6,7 @@
 To design and model a Socket and Spigot Joint using Autodesk Fusion 360 and study its construction and working principle.
 
 **Name : THULASI J**
+
 **Reg No: 212224250020**
 
 **2. SOFTWARE REQUIRED:**
